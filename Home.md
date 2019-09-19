@@ -1,0 +1,17 @@
+## Description of the project
+
+ Working prototype of a single page application where the
+user can add, edit and remove incomes and expenses. The transactions upload should
+be possible either by uploading bank statements or inserting transactions manually. The
+whole user-flow should be designed to be as streamlined as possible. In addition, graphs
+and visualizations should be generated based on the uploaded transactions.
+
+
+### Project members:
+
+Alex Kozhaev <br>
+Anette Jaakson <br>
+Artur Aralov <br>
+Sergei Eensalu
+
+## [1st iteration](https://github.com/AralovArtur/Monto/wiki/1st-iteration)
