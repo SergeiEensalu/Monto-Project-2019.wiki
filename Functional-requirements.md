@@ -1,0 +1,49 @@
+There is only one type of role which is user. User can have many accounts.
+
+### Registration
+* User should be able to register via provided registration form
+* User should be able to register via Facebook and Google
+
+### Authentication
+* User should be able to log in via provided login form
+* User should be able to log in via Facebook and Google
+
+### Functionality related to account management
+* User should be able to add multiple accounts
+* User should be able to add transactions under different accounts
+* User should be able to remove account
+* User should be able to change password
+* User should be able to recover password
+* User should be able to delete account
+
+### Functionality related to incomes
+* User should be able to add income manually
+* User should be able to edit income manually
+* User should be able to remove income manually
+* User should be able to add income by uploading bank statement
+* User should be able to edit income by uploading bank statement
+* User should be able to remove income by uploading bank statement
+
+### Functionality related to expenses 
+* User should be able to add expense manually
+* User should be able to edit expense manually
+* User should be able to remove expense manually
+* User should be able to add expense by uploading bank statement
+* User should be able to edit expense by uploading bank statement
+* User should be able to remove expense by uploading bank statement
+
+### Functionality related to categories
+* User can add income categories
+* User can edit income categories
+* User can remove income categories
+* User can add expense categories
+* User can edit expense categories
+* User can remove expense categories
+
+### Functionality related to business
+* Application should be able to suggest categories to each transaction in uploaded bank statements by predefined rules
+* Application should show income amount
+* Application should show expense amount
+* Application should show saved money amount
+* Application should show average monthly expense amount
+* Application should show expenses by category weekly/monthly/yearly
