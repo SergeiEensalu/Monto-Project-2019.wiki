@@ -41,5 +41,5 @@ During our weekly meetings.
 
 Task that has been developed, tested and reviewed by each team member.
 
-### [Scope](https://github.com/AralovArtur/Monto/wiki/Initial-estimates)
+### [Scope](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Initial-estimates)
 
