@@ -5,4 +5,4 @@
 ### [Functional requirements](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Functional-requirements)
 ### [Non-functional requirements](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Non-functional-requirements)
 ### [Use cases](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases)
-### [Project plan](https://github.com/AralovArtur/Monto/wiki/Project-plan)
+### [Project plan](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Project-plan)
