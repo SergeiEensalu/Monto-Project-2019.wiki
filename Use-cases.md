@@ -38,4 +38,4 @@ Login page is displayed to user
 **Alternative scenarios**
 * If user enters wrong login credentials, notification message will appear that incorrect data has been entered, so the user will not be redirected to the home page
 
-[Tasks](https://github.com/AralovArtur/Monto/issues?utf8=%E2%9C%93&q=label%3A%22UC-2%22)
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/labels/UC-2)
