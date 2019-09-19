@@ -14,4 +14,4 @@ Anette Jaakson <br>
 Artur Aralov <br>
 Sergei Eensalu
 
-## [1st iteration](https://github.com/AralovArtur/Monto/wiki/1st-iteration)
+## [1st iteration](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/1st-iteration)
