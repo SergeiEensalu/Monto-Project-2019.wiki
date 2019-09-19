@@ -19,7 +19,7 @@ User homepage displayed
 * If user clicks "Cancel" button instead of "Save" button, expense will not be saved, the user will be redirected to home page
 * If user clicks on any tab then user will be redirected to this particular tab
 
-[Tasks](https://github.com/AralovArtur/Monto/issues?utf8=%E2%9C%93&q=label%3A%22UC-1%22)
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-1+)
 
 ## UC-2 Logging in
 
