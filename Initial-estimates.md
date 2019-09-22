@@ -24,6 +24,7 @@ About Xh of work estimated for the 2nd iteration.
 [Use cases](https://github.com/SergeiEensalu/Monto-Project-2019/issues/24) - 3h 
 [Enter tasks for second iteration](https://github.com/SergeiEensalu/Monto-Project-2019/issues/23) - 3h 
 [User table](https://github.com/SergeiEensalu/Monto-Project-2019/issues/10) - 3h 
+[Home page](https://github.com/SergeiEensalu/Monto-Project-2019/issues/9) - 3h 
 
 
 
