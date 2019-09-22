@@ -23,10 +23,10 @@ About Xh of work estimated for the 2nd iteration.
 [#Create mockups](https://github.com/SergeiEensalu/Monto-Project-2019/issues/32) - 6h <br>
 [Use cases](https://github.com/SergeiEensalu/Monto-Project-2019/issues/24) - 3h <br>
 [Enter tasks for second iteration](https://github.com/SergeiEensalu/Monto-Project-2019/issues/23) - 3h <br>
-[User table](https://github.com/SergeiEensalu/Monto-Project-2019/issues/10) - 3h <br>
-[Home page](https://github.com/SergeiEensalu/Monto-Project-2019/issues/9) - 3h <br>
-[Successful authentication](https://github.com/SergeiEensalu/Monto-Project-2019/issues/8) - 2h <br>
-[Create login form](https://github.com/SergeiEensalu/Monto-Project-2019/issues/7) - 2h <br>
+[User table](https://github.com/SergeiEensalu/Monto-Project-2019/issues/10) - 2h <br>
+[Home page](https://github.com/SergeiEensalu/Monto-Project-2019/issues/9) - 2h <br>
+[Successful authentication](https://github.com/SergeiEensalu/Monto-Project-2019/issues/8) - 3h <br>
+[Create login form](https://github.com/SergeiEensalu/Monto-Project-2019/issues/7) - 3h <br>
 
 
 ### 3rd iteration
