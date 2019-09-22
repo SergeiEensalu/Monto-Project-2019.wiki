@@ -27,6 +27,10 @@ About Xh of work estimated for the 2nd iteration.
 [Home page](https://github.com/SergeiEensalu/Monto-Project-2019/issues/9) - 2h <br>
 [Successful authentication](https://github.com/SergeiEensalu/Monto-Project-2019/issues/8) - 3h <br>
 [Create login form](https://github.com/SergeiEensalu/Monto-Project-2019/issues/7) - 3h <br>
+[Post request for income](https://github.com/SergeiEensalu/Monto-Project-2019/issues/36) - 1h <br>
+[Get request for income](https://github.com/SergeiEensalu/Monto-Project-2019/issues/35) - 1h <br>
+[Add more use cases](https://github.com/SergeiEensalu/Monto-Project-2019/issues/33) - 4h <br>
+
 
 
 ### 3rd iteration
@@ -45,6 +49,7 @@ About Xh of work estimated for the 3nd iteration.
 [#Account management visualization](https://github.com/AralovArtur/Monto/issues/43) - 10h <br>
 [#Categories management visualization](https://github.com/SergeiEensalu/Monto-Project-2019/issues/51) - 10h <br>
 [#Regex categorization visualization](https://github.com/SergeiEensalu/Monto-Project-2019/issues/52) - 10h <br>
+[Add different categories of visualisations](https://github.com/SergeiEensalu/Monto-Project-2019/issues/29) - 8h <br>
 
 
 ### 4th iteration
