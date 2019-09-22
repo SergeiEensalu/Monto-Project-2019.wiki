@@ -21,12 +21,12 @@ About Xh of work estimated for the 2nd iteration.
 [#Add/delete categories in database](https://github.com/SergeiEensalu/Monto-Project-2019/issues/48) - 4h <br>
 [#Add Continuous Integration (CI) to the Application](https://github.com/SergeiEensalu/Monto-Project-2019/issues/34) - 6h <br>
 [#Create mockups](https://github.com/SergeiEensalu/Monto-Project-2019/issues/32) - 6h <br>
-[Use cases](https://github.com/SergeiEensalu/Monto-Project-2019/issues/24) - 3h 
-[Enter tasks for second iteration](https://github.com/SergeiEensalu/Monto-Project-2019/issues/23) - 3h 
-[User table](https://github.com/SergeiEensalu/Monto-Project-2019/issues/10) - 3h 
-[Home page](https://github.com/SergeiEensalu/Monto-Project-2019/issues/9) - 3h 
-[Successful authentication](https://github.com/SergeiEensalu/Monto-Project-2019/issues/8) - 2h 
-[Create login form](https://github.com/SergeiEensalu/Monto-Project-2019/issues/7) - 2h
+[Use cases](https://github.com/SergeiEensalu/Monto-Project-2019/issues/24) - 3h <br>
+[Enter tasks for second iteration](https://github.com/SergeiEensalu/Monto-Project-2019/issues/23) - 3h <br>
+[User table](https://github.com/SergeiEensalu/Monto-Project-2019/issues/10) - 3h <br>
+[Home page](https://github.com/SergeiEensalu/Monto-Project-2019/issues/9) - 3h <br>
+[Successful authentication](https://github.com/SergeiEensalu/Monto-Project-2019/issues/8) - 2h <br>
+[Create login form](https://github.com/SergeiEensalu/Monto-Project-2019/issues/7) - 2h <br>
 
 
 ### 3rd iteration
