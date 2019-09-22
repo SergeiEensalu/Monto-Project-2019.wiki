@@ -21,6 +21,7 @@ About Xh of work estimated for the 2nd iteration.
 [#Add/delete categories in database](https://github.com/SergeiEensalu/Monto-Project-2019/issues/48) - 4h <br>
 [#Add Continuous Integration (CI) to the Application](https://github.com/SergeiEensalu/Monto-Project-2019/issues/34) - 6h <br>
 [#Create mockups](https://github.com/SergeiEensalu/Monto-Project-2019/issues/32) - 6h <br>
+[Add expense performance indicators](https://github.com/SergeiEensalu/Monto-Project-2019/issues/26) - 6h 
 
 
 ### 3rd iteration
