@@ -44,3 +44,5 @@ About Xh of work estimated for the 3nd iteration.
 About Xh of work estimated for the 4nd iteration.
 
 [#Save transactions in database](https://github.com/AralovArtur/Monto/issues/29) - 6h <br>
+[#User setting page](https://github.com/SergeiEensalu/Monto-Project-2019/issues/45) - 8h <br>
+[#Change user password](https://github.com/SergeiEensalu/Monto-Project-2019/issues/46) - 4h <br>
