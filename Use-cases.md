@@ -11,13 +11,13 @@ User homepage displayed
 2. User writes a title for expense
 3. User selects the category type from a drop-down list
 4. User selects the date from a calendar
-5. User writes a location for expense
+5. User writes a sum for expense
 6. User clicks on "Save" button
 7. Committed expense is displayed in the table "Expense list"
 
 **Alternative scenarios**
 * If user clicks "Cancel" button instead of "Save" button, expense will not be saved, the user will be redirected to home page
-* If user clicks on any tab then user will be redirected to this particular tab
+* If user clicks on specific tab then user will be redirected to this specific tab
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-1+)
 
@@ -39,3 +39,26 @@ Login page is displayed to user
 * If user enters wrong login credentials, notification message will appear that incorrect data has been entered, so the user will not be redirected to the home page
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/labels/UC-2)
+
+## UC-3 Adding income
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+User homepage displayed
+
+**Main scenario**
+1. User clicks on "Incomes" tab
+2. User writes a title for income
+3. User selects the category type from a drop-down list
+4. User selects the date from a calendar
+5. User writes a sum for income
+6. User clicks on "Save" button
+7. Committed income is displayed in the table "Income list"
+
+**Alternative scenarios**
+* If user clicks "Cancel" button instead of "Save" button, income will not be saved, the user will be redirected to home page
+* If user clicks on specific tab then user will be redirected to this specific tab
+
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-1+)
