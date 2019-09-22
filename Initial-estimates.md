@@ -22,6 +22,7 @@ About Xh of work estimated for the 2nd iteration.
 [#Add Continuous Integration (CI) to the Application](https://github.com/SergeiEensalu/Monto-Project-2019/issues/34) - 6h <br>
 [#Create mockups](https://github.com/SergeiEensalu/Monto-Project-2019/issues/32) - 6h <br>
 [Use cases](https://github.com/SergeiEensalu/Monto-Project-2019/issues/24) - 3h 
+[Enter tasks for second iteration](https://github.com/SergeiEensalu/Monto-Project-2019/issues/23) - 3h 
 
 
 
