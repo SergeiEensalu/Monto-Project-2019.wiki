@@ -16,27 +16,27 @@ About Xh of work estimated for the 2nd iteration.
 [#User login](https://github.com/SergeiEensalu/Monto-Project-2019/issues/42) - 5h <br>
 [#Income visualisation](https://github.com/SergeiEensalu/Monto-Project-2019/issues/27) - 4h <br>
 [#Expense visualisation](https://github.com/SergeiEensalu/Monto-Project-2019/issues/28) - 4h <br>
-[#Add/delete accounts in database]() - 5h <br>
-[#Automatic categorisation by regex]() - 7h <br>
-[#Add/delete categories in database](https://github.com/AralovArtur/Monto/issues/31) - 4h <br>
+[#Add/delete accounts in database](https://github.com/SergeiEensalu/Monto-Project-2019/issues/47) - 5h <br>
+[#Automatic categorisation by regex](https://github.com/SergeiEensalu/Monto-Project-2019/issues/49) - 7h <br>
+[#Add/delete categories in database](https://github.com/SergeiEensalu/Monto-Project-2019/issues/48) - 4h <br>
 
 
 ### 3rd iteration
 
 About Xh of work estimated for the 3nd iteration.
 
-[#Import data tab needs to be created](https://github.com/AralovArtur/Monto/issues/18) - 2h <br>
-[#Upload .csv file](https://github.com/AralovArtur/Monto/issues/19) - 4h <br>
-[#Upload .excel file](https://github.com/AralovArtur/Monto/issues/20) - 4h <br>
+[#Import data tab needs to be created](https://github.com/SergeiEensalu/Monto-Project-2019/issues/14) - 2h <br>
+[#Upload .csv file](https://github.com/SergeiEensalu/Monto-Project-2019/issues/15) - 4h <br>
+[#Upload .excel file](https://github.com/SergeiEensalu/Monto-Project-2019/issues/16) - 4h <br>
 [#Delete user](https://github.com/SergeiEensalu/Monto-Project-2019/issues/43) - 3h <br>
 [#Register with Google/Facebook](https://github.com/SergeiEensalu/Monto-Project-2019/issues/44) - 6h <br>
-[#Expense performance indicatros](https://github.com/AralovArtur/Monto/issues/34) - 
+[#Expense performance indicators](https://github.com/SergeiEensalu/Monto-Project-2019/issues/26) - 
  10h <br>
-[#Income performance indicators](https://github.com/AralovArtur/Monto/issues/33) - 9h <br>
-[#Dashboard with the most useful information](https://github.com/AralovArtur/Monto/issues/38) - 9h <br>
-[#Account management visualisation](https://github.com/AralovArtur/Monto/issues/43) - 10h <br>
-[#Categories management visualisation](https://github.com/AralovArtur/Monto/issues/44) - 10h <br>
-[#Regex categarisation visualisation](https://github.com/AralovArtur/Monto/issues/45) - 10h <br>
+[#Income performance indicators](https://github.com/SergeiEensalu/Monto-Project-2019/issues/25) - 9h <br>
+[#Dashboard with the most useful information](https://github.com/SergeiEensalu/Monto-Project-2019/issues/30) - 9h <br>
+[#Account management visualization](https://github.com/AralovArtur/Monto/issues/43) - 10h <br>
+[#Categories management visualization](https://github.com/SergeiEensalu/Monto-Project-2019/issues/51) - 10h <br>
+[#Regex categorization visualization](https://github.com/SergeiEensalu/Monto-Project-2019/issues/52) - 10h <br>
 
 
 ### 4th iteration
