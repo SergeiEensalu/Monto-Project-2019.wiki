@@ -35,7 +35,7 @@ About 93h of work estimated for the 2nd iteration.
 
 ### 3rd iteration
 
-About Xh of work estimated for the 3nd iteration.
+About 85h of work estimated for the 3nd iteration.
 
 [#Import data tab needs to be created](https://github.com/SergeiEensalu/Monto-Project-2019/issues/14) - 2h <br>
 [#Upload .csv file](https://github.com/SergeiEensalu/Monto-Project-2019/issues/15) - 4h <br>
@@ -54,7 +54,7 @@ About Xh of work estimated for the 3nd iteration.
 
 ### 4th iteration
 
-About Xh of work estimated for the 4nd iteration.
+About 18h of work estimated for the 4nd iteration.
 
 [#Save transactions in database](https://github.com/SergeiEensalu/Monto-Project-2019/issues/17) - 6h <br>
 [#User setting page](https://github.com/SergeiEensalu/Monto-Project-2019/issues/45) - 8h <br>
