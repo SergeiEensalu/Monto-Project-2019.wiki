@@ -19,7 +19,8 @@ About Xh of work estimated for the 2nd iteration.
 [#Add/delete accounts in database](https://github.com/SergeiEensalu/Monto-Project-2019/issues/47) - 5h <br>
 [#Automatic categorisation by regex](https://github.com/SergeiEensalu/Monto-Project-2019/issues/49) - 7h <br>
 [#Add/delete categories in database](https://github.com/SergeiEensalu/Monto-Project-2019/issues/48) - 4h <br>
-[Add Continuous Integration (CI) to the Application](https://github.com/SergeiEensalu/Monto-Project-2019/issues/34) - 9h <br>
+[#Add Continuous Integration (CI) to the Application](https://github.com/SergeiEensalu/Monto-Project-2019/issues/34) - 6h <br>
+[#Create mockups](https://github.com/SergeiEensalu/Monto-Project-2019/issues/32) - 6h <br>
 
 
 ### 3rd iteration
