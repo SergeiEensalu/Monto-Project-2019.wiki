@@ -28,8 +28,8 @@ About Xh of work estimated for the 3nd iteration.
 [#Import data tab needs to be created](https://github.com/AralovArtur/Monto/issues/18) - 2h <br>
 [#Upload .csv file](https://github.com/AralovArtur/Monto/issues/19) - 4h <br>
 [#Upload .excel file](https://github.com/AralovArtur/Monto/issues/20) - 4h <br>
-[#Delete user](https://github.com/AralovArtur/Monto/issues/26) - 3h <br>
-[#Register with Google/Facebook](https://github.com/AralovArtur/Monto/issues/25) - 6h <br>
+[#Delete user](https://github.com/SergeiEensalu/Monto-Project-2019/issues/43) - 3h <br>
+[#Register with Google/Facebook](https://github.com/SergeiEensalu/Monto-Project-2019/issues/44) - 6h <br>
 [#Expense performance indicatros](https://github.com/AralovArtur/Monto/issues/34) - 
  10h <br>
 [#Income performance indicators](https://github.com/AralovArtur/Monto/issues/33) - 9h <br>
