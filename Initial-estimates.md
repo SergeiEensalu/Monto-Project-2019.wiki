@@ -3,7 +3,7 @@ Below are all the tasks that will need to be performed during the development of
 
 ### 2nd iteration
 
-About Xh of work estimated for the 2nd iteration.
+About 93h of work estimated for the 2nd iteration.
 
 [#Expense tab needs to be added](https://github.com/SergeiEensalu/Monto-Project-2019/issues/1) - 2h <br>
 [#Select expense data](https://github.com/SergeiEensalu/Monto-Project-2019/issues/2) - 3h <br>
