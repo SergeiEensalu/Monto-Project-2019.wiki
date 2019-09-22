@@ -25,6 +25,7 @@ About Xh of work estimated for the 2nd iteration.
 [Enter tasks for second iteration](https://github.com/SergeiEensalu/Monto-Project-2019/issues/23) - 3h 
 [User table](https://github.com/SergeiEensalu/Monto-Project-2019/issues/10) - 3h 
 [Home page](https://github.com/SergeiEensalu/Monto-Project-2019/issues/9) - 3h 
+[Successful authentication](https://github.com/SergeiEensalu/Monto-Project-2019/issues/8) - 2h 
 
 
 
