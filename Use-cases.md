@@ -202,4 +202,4 @@ User homepage displayed
 **Alternative scenarios**
 * Are absent.
 
-[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-7+)
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-10+)
