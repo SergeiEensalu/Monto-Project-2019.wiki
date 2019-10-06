@@ -27,7 +27,7 @@ User homepage displayed
 User
 
 **Preconditions** <br>
-Login page is displayed to user
+Login page is displayed
 
 **Main scenario**
 1. User enters username
