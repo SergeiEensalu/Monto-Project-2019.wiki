@@ -117,7 +117,7 @@ User homepage displayed
 6. Edited expense is displayed in the table "Expense list"
 
 **Alternative scenarios**
-* If user clicks "Cancel" button instead of "Save" button, selected expense will not be saved, the user will again see a list of all expenses
+* If user clicks on "Cancel" button instead of "Save" button, selected expense will not be saved, the user will again see a list of all expenses
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?q=is%3Aissue+is%3Aopen+label%3AUC-6)
 
@@ -135,7 +135,32 @@ User homepage displayed
 3. Delited expense is removed from the table "Expense list"
 
 **Alternative scenarios**
-* are absent
+* Are absent
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?q=is%3Aissue+is%3Aopen+label%3AUC-7)
 
+## UC-8 Uploading bank statements
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+User homepage displayed
+
+**Main scenario**
+1. User clicks on "Upload file" tab
+2. User clicks on "Choose File" button
+3. File upload window opens
+4. User selects CSV or XLS file
+5. User clicks on "Open" button
+6. Bank statements window appears with all transactions that were in the file
+7. User notes which transaction relates to expenses and which to incomes
+8. User clicks on "Save" button
+9. Notification window appears with message "Bank statements are saved successfully."
+10. Bank statements will be saved in database.
+
+**Alternative scenarios**
+* If user selects file not in CSV or XLS format, then notification window appears with message "This file format is not supported.". No data will be saved in database.
+* * If user clicks on "Cancel" button instead of "Save" button, bank statements will not be saved, the user will again see a "File upload" page. No data will be saved in database.
+
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?q=is%3Aissue+is%3Aopen+label%3AUC-7)
