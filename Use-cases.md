@@ -61,6 +61,9 @@ User homepage displayed
 * If user clicks on "Cancel" button instead of "Save" button, income will not be saved, the user will be redirected to home page.
 * If user clicks on specific tab then user will be redirected to this specific tab. 
 
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-3)
+
+
 ## UC-4 Viewing dashboard
 
 **Primary actor** <br>
