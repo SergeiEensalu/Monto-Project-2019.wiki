@@ -120,3 +120,22 @@ User homepage displayed
 * If user clicks "Cancel" button instead of "Save" button, selected expense will not be saved, the user will again see a list of all expenses
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?q=is%3Aissue+is%3Aopen+label%3AUC-6)
+
+## UC-7 Deleting an expense
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+User homepage displayed
+
+**Main scenario**
+1. User clicks on "Expenses" tab
+2. User clicks on "Delete" button next to expense, the data of which he wants to delete
+3. Delited expense is removed from the table "Expense list"
+
+**Alternative scenarios**
+* are absent
+
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?q=is%3Aissue+is%3Aopen+label%3AUC-7)
+
