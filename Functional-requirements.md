@@ -17,7 +17,7 @@ There is only one type of role which is user. User can have many accounts.
 * User should be able to delete account
 
 ### Functionality related to incomes
-* User should be able to add income manually
+* User should be able to add income manually [UC-3](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-3-adding-an-income)
 * User should be able to edit income manually
 * User should be able to remove income manually
 * User should be able to add income by uploading bank statement
