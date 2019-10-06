@@ -185,3 +185,21 @@ User homepage displayed
 * If user clicks on "Cancel" button instead of "Save" button, selected income will not be saved, the user will again see a list of all incomes.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-9+)
+
+## UC-10 Deleting an income
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+User homepage displayed
+
+**Main scenario**
+1. User clicks on "Incomes" tab
+2. User clicks on "Delete" button next to income, the data of which he wants to delete
+3. Delited income is removed from the table "Income list"
+
+**Alternative scenarios**
+* Are absent.
+
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-7+)
