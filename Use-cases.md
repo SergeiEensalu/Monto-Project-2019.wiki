@@ -81,3 +81,25 @@ Monto homepage displayed
 * If user clicks on specific tab then user will be redirected to this specific tab
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/labels/UC-4)
+
+## UC-5 Registration
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+Monto landing page is displayed
+
+**Main scenario**
+1. User clicks on "Sign Up" tab
+2. User enters email
+3. User enters password two times
+4. User clicks register
+5. User is redirected to home page
+
+
+
+**Alternative scenarios**
+* If user enters already existing email, different passwords or password with length less than 8 then user will not be registered.
+
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/labels/UC-5)
