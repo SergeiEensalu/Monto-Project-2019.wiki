@@ -16,7 +16,7 @@ User homepage displayed
 7. Committed expense is displayed in the table "Expense list"
 
 **Alternative scenarios**
-* If user clicks "Cancel" button instead of "Save" button, expense will not be saved, the user will be redirected to home page
+* If user clicks on "Cancel" button instead of "Save" button, expense will not be saved, the user will be redirected to home page
 * If user clicks on specific tab then user will be redirected to this specific tab
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-1+)
@@ -58,7 +58,7 @@ User homepage displayed
 7. Committed income is displayed in the table "Income list"
 
 **Alternative scenarios**
-* If user clicks "Cancel" button instead of "Save" button, income will not be saved, the user will be redirected to home page
+* If user clicks on "Cancel" button instead of "Save" button, income will not be saved, the user will be redirected to home page
 * If user clicks on specific tab then user will be redirected to this specific tab
 
 ## UC-4 Viewing dashboard
@@ -72,10 +72,8 @@ Monto homepage displayed
 **Main scenario**
 1. User clicks on "Dashboard" tab
 2. User sees different graphs based on his spendings and incomes
-3. If user clicks "Income" button in "Dashboard" page then only graphs based on incomes are displayed.
-4. If user clicks "Expense" button in "Dashboard" page then only graphs based on expenses are displayed.
-
-
+3. If user clicks on "Income" button in the "Dashboard" page then only graphs based on incomes are displayed.
+4. If user clicks on "Expense" button in the "Dashboard" page then only graphs based on expenses are displayed.
 
 **Alternative scenarios**
 * If user clicks on specific tab then user will be redirected to this specific tab
@@ -97,9 +95,28 @@ Monto landing page is displayed
 4. User clicks register
 5. User is redirected to home page
 
-
-
 **Alternative scenarios**
 * If user enters already existing email, different passwords or password with length less than 8 then user will not be registered.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/labels/UC-5)
+
+## UC-6 Editing an expense
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+User homepage displayed
+
+**Main scenario**
+1. User clicks on "Expenses" tab
+2. User clicks on "Edit" button next to expense, the data of which he wants to change
+3. A window opens showing the data of the selected expense
+4. User edits expense data
+5. User clicks on "Save" button
+6. Edited expense is displayed in the table "Expense list"
+
+**Alternative scenarios**
+* If user clicks "Cancel" button instead of "Save" button, selected expense will not be saved, the user will again see a list of all expenses
+
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-1+)
