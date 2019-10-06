@@ -200,9 +200,36 @@ User homepage displayed
 **Main scenario**
 1. User clicks on "Incomes" tab
 2. User clicks on "Delete" button next to income, the data of which he wants to delete
-3. Delited income is removed from the table "Income list"
+3. Deleted income is removed from the table "Income list"
 
 **Alternative scenarios**
 * Are absent.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-10+)
+
+## UC-11 Changing income categories
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+User homepage displayed
+
+**Main scenario**
+1. User clicks on "Incomes" tab
+2. User clicks on "Edit" button next to categories dropdown list.
+3. User decides to add new category "Sport", so he/she types into "Name" field "Sport".
+4. User clicks "Save" button.
+5. User sees new category "Sport" in dropdown list and decides to rename it to "Sports".
+6. User clicks on "Edit" button next to categories dropdown list.
+7. User types into "Name" field "Sports" and clicks "Save"
+8. User sees updated category "Sports" in dropdown list and decides to delete, because sports is for losers.
+9. User clicks on "Edit" button next to categories dropdown list.
+10. User finds category "Sports" in the list of categories.
+11. User clicks on "Delete" button next to the category.
+12. Category "Sports" gets deleted and no longer appears in the list.
+
+**Alternative scenarios**
+* Are absent.
+
+[Tasks]()
