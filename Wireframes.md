@@ -1,7 +1,7 @@
 * [Sign up](https://ibb.co/W6QWRSD)
 * [Sign in](https://ibb.co/cNxSBh8)
 * [Landing page](https://ibb.co/svhy86h)
-* [Fourth](https://ibb.co/y4WqvzK)
+* [Transactions](https://ibb.co/y4WqvzK)
 * [Fifth](https://ibb.co/26qHFnt)
 * [Sixth](https://ibb.co/gVR653s)
 * [Seventh](https://ibb.co/6mm2N2y)
