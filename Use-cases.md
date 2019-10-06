@@ -160,7 +160,7 @@ User homepage displayed
 7. User notes which transaction relates to expenses and which to incomes
 8. User clicks on "Save" button
 9. Notification window appears with message "Bank statements are saved successfully."
-10. Bank statements will be saved in database.
+10. Bank statements will be saved in database
 
 **Alternative scenarios**
 * If user selects file not in CSV or XLS format, then notification window appears with message "This file format is not supported.". No data will be saved in database.
