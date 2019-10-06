@@ -1,5 +1,5 @@
-* [First](https://ibb.co/W6QWRSD)
-* [Second](https://ibb.co/cNxSBh8)
+* [Sign up](https://ibb.co/W6QWRSD)
+* [Sign in](https://ibb.co/cNxSBh8)
 * [Third](https://ibb.co/svhy86h)
 * [Fourth](https://ibb.co/y4WqvzK)
 * [Fifth](https://ibb.co/26qHFnt)
