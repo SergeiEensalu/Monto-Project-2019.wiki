@@ -1,4 +1,4 @@
-## UC-1 Adding expense
+## UC-1 Adding an expense
 
 **Primary actor** <br>
 User
@@ -40,7 +40,7 @@ Login page is displayed
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/labels/UC-2)
 
-## UC-3 Adding income
+## UC-3 Adding an income
 
 **Primary actor** <br>
 User
