@@ -24,9 +24,9 @@ There is only one type of role which is user. User can have many accounts.
 
 ### Functionality related to expenses 
 * User should be able to add expense manually [UC-1](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-1-adding-expense)
-* User should be able to edit expense manually
-* User should be able to remove expense manually
-* User should be able to add expense by uploading bank statement
+* User should be able to edit expense manually [UC-6](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-6-editing-an-expense)
+* User should be able to remove expense manually [UC-7](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-7-deleting-an-expense)
+* User should be able to add expense by uploading bank statement [UC-8](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-8-uploading-bank-statements)
 
 ### Functionality related to categories
 * User can add income categories
