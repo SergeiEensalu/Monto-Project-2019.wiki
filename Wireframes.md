@@ -2,7 +2,7 @@
 * [Sign in](https://ibb.co/cNxSBh8)
 * [Landing page](https://ibb.co/svhy86h)
 * [Transactions](https://ibb.co/y4WqvzK)
-* [Fifth](https://ibb.co/26qHFnt)
+* [Transaction adding](https://ibb.co/26qHFnt)
 * [Sixth](https://ibb.co/gVR653s)
 * [Seventh](https://ibb.co/6mm2N2y)
 * [Eighth](https://ibb.co/nfd1VNS)
