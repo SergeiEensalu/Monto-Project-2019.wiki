@@ -184,4 +184,4 @@ User homepage displayed
 **Alternative scenarios**
 * If user clicks on "Cancel" button instead of "Save" button, selected income will not be saved, the user will again see a list of all incomes.
 
-[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-8+)
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-9+)
