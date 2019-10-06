@@ -161,6 +161,6 @@ User homepage displayed
 
 **Alternative scenarios**
 * If user selects file not in CSV or XLS format, then notification window appears with message "This file format is not supported.". No data will be saved in database.
-* * If user clicks on "Cancel" button instead of "Save" button, bank statements will not be saved, the user will again see a "File upload" page. No data will be saved in database.
+* If user clicks on "Cancel" button instead of "Save" button, bank statements will not be saved, the user will again see a "File upload" page. No data will be saved in database.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?q=is%3Aissue+is%3Aopen+label%3AUC-7)
