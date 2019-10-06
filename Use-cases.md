@@ -58,8 +58,8 @@ User homepage displayed
 7. Committed income is displayed in the table "Income list"
 
 **Alternative scenarios**
-* If user clicks on "Cancel" button instead of "Save" button, income will not be saved, the user will be redirected to home page
-* If user clicks on specific tab then user will be redirected to this specific tab
+* If user clicks on "Cancel" button instead of "Save" button, income will not be saved, the user will be redirected to home page.
+* If user clicks on specific tab then user will be redirected to this specific tab. 
 
 ## UC-4 Viewing dashboard
 
@@ -76,7 +76,7 @@ Monto homepage displayed
 4. If user clicks on "Expense" button in the "Dashboard" page then only graphs based on expenses are displayed.
 
 **Alternative scenarios**
-* If user clicks on specific tab then user will be redirected to this specific tab
+* If user clicks on specific tab then user will be redirected to this specific tab.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/labels/UC-4)
 
@@ -117,7 +117,7 @@ User homepage displayed
 6. Edited expense is displayed in the table "Expense list"
 
 **Alternative scenarios**
-* If user clicks on "Cancel" button instead of "Save" button, selected expense will not be saved, the user will again see a list of all expenses
+* If user clicks on "Cancel" button instead of "Save" button, selected expense will not be saved, the user will again see a list of all expenses.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-6+)
 
@@ -135,7 +135,7 @@ User homepage displayed
 3. Delited expense is removed from the table "Expense list"
 
 **Alternative scenarios**
-* Are absent
+* Are absent.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-7+)
 
@@ -164,3 +164,22 @@ User homepage displayed
 * If user clicks on "Cancel" button instead of "Save" button, bank statements will not be saved, the user will again see a "File upload" page. No data will be saved in database.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-8+)
+
+## UC-9 Editing an income
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+User homepage displayed
+
+**Main scenario**
+1. User clicks on "Incomes" tab
+2. User clicks on "Edit" button next to income, the data of which he wants to change
+3. A window opens showing the data of the selected income
+4. User edits incomes data
+5. User clicks on "Save" button
+6. Edited income is displayed in the table "Expense list"
+
+**Alternative scenarios**
+* If user clicks on "Cancel" button instead of "Save" button, selected income will not be saved, the user will again see a list of all incomes.
