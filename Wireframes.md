@@ -3,6 +3,6 @@
 * [Landing page](https://ibb.co/svhy86h)
 * [Transactions](https://ibb.co/y4WqvzK)
 * [Transaction adding](https://ibb.co/26qHFnt)
-* [Sixth](https://ibb.co/gVR653s)
-* [Seventh](https://ibb.co/6mm2N2y)
+* [Category adding and editing](https://ibb.co/gVR653s)
+* [Account adding and editing](https://ibb.co/6mm2N2y)
 * [Eighth](https://ibb.co/nfd1VNS)
