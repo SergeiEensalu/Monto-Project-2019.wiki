@@ -61,4 +61,23 @@ User homepage displayed
 * If user clicks "Cancel" button instead of "Save" button, income will not be saved, the user will be redirected to home page
 * If user clicks on specific tab then user will be redirected to this specific tab
 
-[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/labels/UC-3)
+## UC-4 Viewing dashboard
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+Monto homepage displayed
+
+**Main scenario**
+1. User clicks on "Dashboard" tab
+2. User sees different graphs based on his spendings and incomes
+3. If user clicks "Income" button in "Dashboard" page then only graphs based on incomes are displayed.
+4. If user clicks "Expense" button in "Dashboard" page then only graphs based on expenses are displayed.
+
+
+
+**Alternative scenarios**
+* If user clicks on specific tab then user will be redirected to this specific tab
+
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/labels/UC-4)
