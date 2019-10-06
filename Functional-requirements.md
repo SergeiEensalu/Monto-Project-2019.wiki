@@ -29,8 +29,6 @@ There is only one type of role which is user. User can have many accounts.
 * User should be able to edit expense manually
 * User should be able to remove expense manually
 * User should be able to add expense by uploading bank statement
-* User should be able to edit expense by uploading bank statement
-* User should be able to remove expense by uploading bank statement
 
 ### Functionality related to categories
 * User can add income categories
