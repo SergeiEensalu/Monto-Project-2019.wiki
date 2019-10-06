@@ -15,3 +15,4 @@ Artur Aralov <br>
 Sergei Eensalu
 
 ## [1st iteration](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/1st-iteration)
+## [2nd iteration](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/2nd-iteration)
