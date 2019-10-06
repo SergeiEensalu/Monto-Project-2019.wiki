@@ -119,4 +119,4 @@ User homepage displayed
 **Alternative scenarios**
 * If user clicks "Cancel" button instead of "Save" button, selected expense will not be saved, the user will again see a list of all expenses
 
-[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-1+)
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?q=is%3Aissue+is%3Aopen+label%3AUC-6)
