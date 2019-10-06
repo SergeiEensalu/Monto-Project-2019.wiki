@@ -23,7 +23,7 @@ There is only one type of role which is user. User can have many accounts.
 * User should be able to add income by uploading bank statement
 
 ### Functionality related to expenses 
-* User should be able to add expense manually
+* User should be able to add expense manually [UC-1](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-1-adding-expense)
 * User should be able to edit expense manually
 * User should be able to remove expense manually
 * User should be able to add expense by uploading bank statement
