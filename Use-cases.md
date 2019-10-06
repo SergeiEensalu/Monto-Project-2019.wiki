@@ -16,8 +16,8 @@ User homepage displayed
 7. Committed expense is displayed in the table "Expense list"
 
 **Alternative scenarios**
-* If user clicks on "Cancel" button instead of "Save" button, expense will not be saved, the user will be redirected to home page
-* If user clicks on specific tab then user will be redirected to this specific tab
+* If user clicks on "Cancel" button instead of "Save" button, expense will not be saved, the user will be redirected to home page.
+* If user clicks on specific tab then user will be redirected to this specific tab.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-1+)
 
@@ -36,7 +36,7 @@ Login page is displayed
 4. User is redirected to home page
 
 **Alternative scenarios**
-* If user enters wrong login credentials, notification message will appear that incorrect data has been entered, so the user will not be redirected to the home page
+* If user enters wrong login credentials, notification message will appear that incorrect data has been entered, so the user will not be redirected to the home page.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/labels/UC-2)
 
