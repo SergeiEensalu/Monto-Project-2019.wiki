@@ -274,3 +274,55 @@ Login page is displayed
 * If user enters wrong login credentials, notification message will appear that incorrect data has been entered, so the user will not be redirected to the home page.
 
 [Tasks]()
+
+## UC-14 Adding an account (asset)
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+User homepage displayed
+
+**Main scenario**
+1. User clicks on "Transactions" tab.
+2. User clicks on "+" or "-" button.
+3. User clicks on "Edit" button next to accounts dropdown list.
+4. User decides to add new account "Swedbank", so he/she types into "Name" field "Swedbank".
+6. User types chooses "Personal" in "type" field, because this account is for personal transactions.
+7. User clicks "Save" button.
+8. User sees new account "Swedbank" in dropdown list.
+
+**Alternative scenarios**
+* Are absent.
+
+[Tasks]()
+
+## UC-15 Adding transactions under different accounts
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+User homepage displayed, saved accounts "a" and "b"
+
+**Main scenario**
+1. User clicks on "Transactions" tab
+2. User clicks on "+" button.
+3. User writes a title for income
+4. User selects the category type from a drop-down list
+5. User selects the date from a calendar
+6. User writes a sum for income
+7. User chooses account "a" from accounts dropdown list.
+8. User clicks on "Save" button
+9. Committed income is displayed in the table "Transactions list" with account "a"
+10. User clicks on "+" button.
+11. User completes all the fields except account.
+12. User chooses account "b" from accounts dropdown list.
+13. User clicks on "Save" button
+14. Committed income is displayed in the table "Transactions list" with account "b"
+
+**Alternative scenarios**
+* If user clicks on "Cancel" button instead of "Save" button, income will not be saved, the user will be redirected to home page.
+* If user clicks on specific tab then user will be redirected to this specific tab. 
+
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-3)
