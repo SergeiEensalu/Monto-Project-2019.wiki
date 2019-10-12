@@ -1,20 +1,20 @@
 There is only one type of role which is user. User can have many accounts.
 
 ### Registration
-* User should be able to register via provided registration form
-* User should be able to register via Facebook and Google
+* User should be able to register via provided registration form [UC-5](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-5-monto-registration)
+* User should be able to register via Facebook and Google [UC-12](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-12-registration-via-facebook-and-google)
 
 ### Authentication
-* User should be able to log in via provided login form
-* User should be able to log in via Facebook and Google
+* User should be able to log in via provided login form [UC-2](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-2-logging-in)
+* User should be able to log in via Facebook and Google [UC-13](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-13-logging-in-with-facebook-or-google)
 
 ### Functionality related to account management
-* User should be able to add multiple accounts
+* User should be able to add multiple accounts (assets)
 * User should be able to add transactions under different accounts
-* User should be able to remove account
+* User should be able to remove an account
 * User should be able to change password
 * User should be able to recover password
-* User should be able to delete account
+* User should be able to delete an account
 
 ### Functionality related to incomes
 * User should be able to add income manually [UC-3](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-3-adding-an-income)
