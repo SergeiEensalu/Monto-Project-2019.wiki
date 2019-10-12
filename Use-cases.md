@@ -83,7 +83,7 @@ Monto homepage displayed
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-4+)
 
-## UC-5 Registration
+## UC-5 Monto registration
 
 **Primary actor** <br>
 User
@@ -218,19 +218,59 @@ User homepage displayed
 **Main scenario**
 1. User clicks on "Transactions" tab.
 2. User clicks on "+" or "-" button.
-2. User clicks on "Edit" button next to categories dropdown list.
-3. User decides to add new category "Sport", so he/she types into "Name" field "Sport".
-4. User clicks "Save" button.
-5. User sees new category "Sport" in dropdown list and decides to rename it to "Sports".
-6. User clicks on "Edit" button next to categories dropdown list.
-7. User types into "Name" field "Sports" and clicks "Save"
-8. User sees updated category "Sports" in dropdown list and decides to delete, because sports is for losers.
-9. User clicks on "Edit" button next to categories dropdown list.
-10. User finds category "Sports" in the list of categories.
-11. User clicks on "Delete" button next to the category.
-12. Category "Sports" gets deleted and no longer appears in the list.
+3. User clicks on "Edit" button next to categories dropdown list.
+4. User decides to add new category "Sport", so he/she types into "Name" field "Sport".
+5. User clicks "Save" button.
+6. User sees new category "Sport" in dropdown list and decides to rename it to "Sports".
+7. User clicks on "Edit" button next to categories dropdown list.
+8. User types into "Name" field "Sports" and clicks "Save"
+9. User sees updated category "Sports" in dropdown list and decides to delete, because sports is for losers.
+10. User clicks on "Edit" button next to categories dropdown list.
+11. User finds category "Sports" in the list of categories.
+12. User clicks on "Delete" button next to the category.
+13. Category "Sports" gets deleted and no longer appears in the list.
 
 **Alternative scenarios**
 * Are absent.
+
+[Tasks]()
+
+## UC-12 Registration via Facebook and Google
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+Monto landing page is displayed
+
+**Main scenario**
+1. User clicks on "Sign Up" tab
+2. User clicks on "Sign up with Facebook" or "Sign up with Google"
+3. User is redirected to Google/Facebook form.
+4. ...
+5. User is redirected to home page
+
+**Alternative scenarios**
+* If user enters already existing email, different passwords or password with length less than 8 then user will not be registered.
+
+[Tasks]()
+
+## UC-13 Logging in with Facebook or Google
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+Login page is displayed
+
+**Main scenario**
+1. User clicks on "Login with Facebook" or "Login with Google" button.
+2. User is redirected to Facebook or Google login form.
+3. User enters Facebook or Google credentials.
+4. User clicks "Login" button.
+5. User is redirected to Monto home page.
+
+**Alternative scenarios**
+* If user enters wrong login credentials, notification message will appear that incorrect data has been entered, so the user will not be redirected to the home page.
 
 [Tasks]()
