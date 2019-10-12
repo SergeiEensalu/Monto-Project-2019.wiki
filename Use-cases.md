@@ -216,7 +216,8 @@ User
 User homepage displayed
 
 **Main scenario**
-1. User clicks on "Incomes" tab
+1. User clicks on "Transactions" tab.
+2. User clicks on "+" or "-" button.
 2. User clicks on "Edit" button next to categories dropdown list.
 3. User decides to add new category "Sport", so he/she types into "Name" field "Sport".
 4. User clicks "Save" button.
