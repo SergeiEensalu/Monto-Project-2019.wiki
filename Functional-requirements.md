@@ -9,7 +9,7 @@ There is only one type of role which is user. User can have many accounts.
 * User should be able to log in via Facebook and Google [UC-13](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-13-logging-in-with-facebook-or-google)
 
 ### Functionality related to account management
-* User should be able to add multiple accounts (assets) [UC-14](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-14-adding-an-account-(asset))
+* User should be able to add multiple accounts (assets) [UC-14](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-14-adding-an-account-asset)
 * User should be able to add transactions under different accounts [UC-15](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-15-adding-transactions-under-different-accounts)
 * User should be able to remove an account
 * User should be able to change password
