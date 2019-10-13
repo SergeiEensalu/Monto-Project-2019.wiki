@@ -71,6 +71,8 @@ About 36h of work estimated for the 4nd iteration.
 [#Income visualisation tesing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/76) - 3h <br>
 [#Expenses visualisation tesing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/77) - 3h <br>
 [#Dashboard with the most useful information tesing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/78) - 3h<br>
+[#delete categories in database testing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/82) - 2h <br>
+
 [#Register with Google/Facebook tesing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/79) - 3h<br>
 [#Meeting with clients to check the project requements](https://github.com/SergeiEensalu/Monto-Project-2019/issues/80) - 5h<br>
 [#Prepare to DEMO](https://github.com/SergeiEensalu/Monto-Project-2019/issues/81) - 5h<br>
