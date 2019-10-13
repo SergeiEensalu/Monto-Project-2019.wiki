@@ -1,5 +1,5 @@
 ### Implemented functionality
-* User of the application can register
+* User can register
 * User can log in
 * User can add expenses
 * User can delete expenses
