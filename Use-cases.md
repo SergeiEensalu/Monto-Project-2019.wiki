@@ -276,7 +276,7 @@ User is logged in
 **Alternative scenarios**
 * Are absent.
 
-[Tasks]()
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-11+)
 
 **Wireframes**
 [Transactions](https://ibb.co/y4WqvzK), [Categories](https://ibb.co/gVR653s)
@@ -300,11 +300,11 @@ Monto landing page is displayed
 **Alternative scenarios**
 * If user enters already existing email, different passwords or password with length less than 8 then user will not be registered.
 
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-12+)
+
 **Wireframes**
 [Landing page](https://ibb.co/svhy86h), [Register](https://ibb.co/W6QWRSD)
 
-
-[Tasks]()
 
 ## UC-13 Logging in with Facebook or Google
 
@@ -324,11 +324,11 @@ Login page is displayed
 **Alternative scenarios**
 * If user enters wrong login credentials, notification message will appear that incorrect data has been entered, so the user will not be redirected to the home page.
 
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-13+)
+
 **Wireframes**
 [Login](https://ibb.co/cNxSBh8)
 
-
-[Tasks]()
 
 ## UC-14 Adding an account (asset)
 
@@ -350,7 +350,7 @@ User is logged in
 **Alternative scenarios**
 * Are absent.
 
-[Tasks]()
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-14+)
 
 **Wireframes**
 [Transactions](https://ibb.co/y4WqvzK), [Accounts](https://ibb.co/6mm2N2y)
@@ -384,7 +384,7 @@ User is logged in, saved accounts "a" and "b"
 * If user clicks on "Cancel" button instead of "Save" button, income will not be saved, the user will be redirected to home page.
 * If user clicks on specific tab then user will be redirected to this specific tab. 
 
-[Tasks]()
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-15+)
 
 **Wireframes**
 [Transactions](https://ibb.co/y4WqvzK), [Add transaction](https://ibb.co/26qHFnt)
@@ -417,7 +417,7 @@ User is logged in
 **Alternative scenarios**
 * Are absent.
 
-[Tasks]()
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-16+)
 
 **Wireframes**
 [Transactions](https://ibb.co/y4WqvzK), [Categories](https://ibb.co/gVR653s)
@@ -443,7 +443,7 @@ User is logged in
 **Alternative scenarios**
 * Are absent.
 
-[Tasks]()
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-17+)
 
 **Wireframes**
 [Dashboard](https://ibb.co/nfd1VNS)
@@ -469,7 +469,7 @@ User is logged in, account "SEB" is created
 **Alternative scenarios**
 * Are absent.
 
-[Tasks]()
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-18+)
 
 **Wireframes**
 [Transactions](https://ibb.co/y4WqvzK), [Accounts](https://ibb.co/6mm2N2y)
