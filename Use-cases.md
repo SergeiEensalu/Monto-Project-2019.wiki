@@ -447,3 +447,29 @@ User is logged in
 
 **Wireframes**
 [Dashboard](https://ibb.co/nfd1VNS)
+
+
+## UC-18 Deleting an account (asset)
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+User is logged in, account "SEB" is created
+
+**Main scenario**
+1. User clicks on "Transactions" tab.
+2. User clicks on "+" or "-" button.
+3. User clicks on "Edit" button next to accounts dropdown list.
+4. User decides to delete account "SEB", because he/se doesn't use it.
+6. User clicks "Delete" button next to "SEB" account.
+7. User clicks "Cancel" button.
+8. Account "SEB" no longer appears in dropdown list.
+
+**Alternative scenarios**
+* Are absent.
+
+[Tasks]()
+
+**Wireframes**
+[Transactions](https://ibb.co/y4WqvzK), [Accounts](https://ibb.co/6mm2N2y)
