@@ -7,19 +7,25 @@ User
 User homepage displayed
 
 **Main scenario**
-1. User clicks on "Expenses" tab
-2. User writes a title for expense
-3. User selects the category type from a drop-down list
-4. User selects the date from a calendar
-5. User writes a sum for expense
-6. User clicks on "Save" button
-7. Committed expense is displayed in the table "Expense list"
+1. User clicks on "Transactions" tab
+2. User clicks on "-" button
+3. User writes a title for expense
+4. User selects the category type from a drop-down list
+5. User selects the date from a calendar
+6. User writes a sum for expense
+7. User clicks on "Save" button
+8. Committed expense is displayed in the table "Transaction list"
 
 **Alternative scenarios**
 * If user clicks on "Cancel" button instead of "Save" button, expense will not be saved, the user will be redirected to home page.
 * If user clicks on specific tab then user will be redirected to this specific tab.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-1+)
+
+**Wireframes**
+[Homepage](https://ibb.co/nfd1VNS)
+[Transactions](https://ibb.co/y4WqvzK)
+[Expense form](https://ibb.co/26qHFnt)
 
 ## UC-2 Logging in
 
@@ -49,19 +55,25 @@ User
 User homepage displayed
 
 **Main scenario**
-1. User clicks on "Incomes" tab
-2. User writes a title for income
-3. User selects the category type from a drop-down list
-4. User selects the date from a calendar
-5. User writes a sum for income
-6. User clicks on "Save" button
-7. Committed income is displayed in the table "Income list"
+1. User clicks on "Transactions" tab
+2. User clicks on "-" button
+3. User writes a title for income
+4. User selects the category type from a drop-down list
+5. User selects the date from a calendar
+6. User writes a sum for income
+7. User clicks on "Save" button
+8. Committed income is displayed in the table "Income list"
 
 **Alternative scenarios**
 * If user clicks on "Cancel" button instead of "Save" button, income will not be saved, the user will be redirected to home page.
 * If user clicks on specific tab then user will be redirected to this specific tab. 
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-3)
+
+**Wireframes**
+[Homepage](https://ibb.co/nfd1VNS)
+[Transactions](https://ibb.co/y4WqvzK)
+[Income form](https://ibb.co/26qHFnt)
 
 
 ## UC-4 Viewing dashboard
