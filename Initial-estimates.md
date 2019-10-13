@@ -59,3 +59,10 @@ About 18h of work estimated for the 4nd iteration.
 [#Save transactions in database](https://github.com/SergeiEensalu/Monto-Project-2019/issues/17) - 6h <br>
 [#User setting page](https://github.com/SergeiEensalu/Monto-Project-2019/issues/45) - 8h <br>
 [#Change user password](https://github.com/SergeiEensalu/Monto-Project-2019/issues/46) - 4h <br>
+      --- TESTS-
+[#User login/logout/register testing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/68) - 3h <br>
+[#Transaction testing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/69) - 3h <br>
+[#Expenses and incomes testing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/70) - 3h <br>
+[#Import data from csv and show all rows in database testing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/71) - 3h <br>
+[#Add new account testing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/72) - 3h <br>
+[#Change categories testing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/73) - 3h <br>
