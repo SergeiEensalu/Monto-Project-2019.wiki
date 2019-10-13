@@ -356,3 +356,25 @@ User homepage displayed
 * Are absent.
 
 [Tasks]()
+
+## UC-17 Checking statistics
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+User homepage displayed
+
+**Main scenario**
+1. User clicks on "Dashboard" tab
+2. User decides to check statistics for current month/
+3. User clicks "Filter" option and chooses "This month"
+4. User sees income amount and expense amount for current month.
+5. User also sees how much money was saved this month.
+6. User scrolls down and sees average monthly saved money amount.
+7. User scrolls down and sees average monthly expense amount.
+
+**Alternative scenarios**
+* Are absent.
+
+[Tasks]()
