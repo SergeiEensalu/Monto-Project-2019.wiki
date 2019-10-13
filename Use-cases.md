@@ -24,12 +24,9 @@ User homepage displayed
 
 **Wireframes**
 
-[Homepage](https://ibb.co/nfd1VNS)
-
-[Transactions](https://ibb.co/y4WqvzK)
-
+[Homepage](https://ibb.co/nfd1VNS), 
+[Transactions](https://ibb.co/y4WqvzK), 
 [Expense form](https://ibb.co/26qHFnt)
-
 ## UC-2 Logging in
 
 **Primary actor** <br>
