@@ -4,11 +4,11 @@ Done :
 
 * User registation / login / logout / Successful authentication functionality 
 * Landing page (main page) 
-* Tabs added: Expenses, Incomes, UpdloadFile Login/Logout
+* Tabs added: Transactions, UpdloadFile, Login/Logout
 * Heroku deploy added
-* Expenses (add, change, delete) functionality
-* Incomes (add, change, delete) functionality
-* Category (add, change, delete) functionality
-* Accounts (add, change, delete) functionality
+* Expenses (add, delete) functionality
+* Incomes (add, delete) functionality
+* Category (add, delete) functionality
+* Accounts (add, delete) functionality
 * Uploade file (.csv file) functionality
 * MockUps 
