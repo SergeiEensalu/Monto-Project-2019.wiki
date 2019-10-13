@@ -72,3 +72,5 @@ About 36h of work estimated for the 4nd iteration.
 [#Expenses visualisation tesing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/77) - 3h <br>
 [#Dashboard with the most useful information tesing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/78) - 3h<br>
 [#Register with Google/Facebook tesing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/79) - 3h<br>
+[#Meeting with clients to check the project requements](https://github.com/SergeiEensalu/Monto-Project-2019/issues/80) - 5h<br>
+[#Prepare to DEMO](https://github.com/SergeiEensalu/Monto-Project-2019/issues/81) - 5h<br>
