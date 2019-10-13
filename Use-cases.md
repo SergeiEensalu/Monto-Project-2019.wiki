@@ -125,6 +125,7 @@ Monto landing page is displayed
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/labels/UC-5)
 
 **Wireframes**
+
 [Landing page](https://ibb.co/svhy86h), [Register](https://ibb.co/W6QWRSD)
 
 
@@ -150,6 +151,7 @@ User is logged in
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-6+)
 
 **Wireframes**
+
 [Transactions](https://ibb.co/y4WqvzK), [Edit](https://ibb.co/26qHFnt)
 
 
@@ -172,6 +174,7 @@ User is logged in
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-7+)
 
 **Wireframes**
+
 [Transactions](https://ibb.co/y4WqvzK)
 
 
@@ -224,6 +227,7 @@ User is logged in
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-9+)
 
 **Wireframes**
+
 [Transactions](https://ibb.co/y4WqvzK), [Edit](https://ibb.co/26qHFnt)
 
 
@@ -246,6 +250,7 @@ User is logged in
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-10+)
 
 **Wireframes**
+
 [Transactions](https://ibb.co/y4WqvzK)
 
 
@@ -279,6 +284,7 @@ User is logged in
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-11+)
 
 **Wireframes**
+
 [Transactions](https://ibb.co/y4WqvzK), [Categories](https://ibb.co/gVR653s)
 
 
@@ -303,6 +309,7 @@ Monto landing page is displayed
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-12+)
 
 **Wireframes**
+
 [Landing page](https://ibb.co/svhy86h), [Register](https://ibb.co/W6QWRSD)
 
 
@@ -327,6 +334,7 @@ Login page is displayed
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-13+)
 
 **Wireframes**
+
 [Login](https://ibb.co/cNxSBh8)
 
 
@@ -353,6 +361,7 @@ User is logged in
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-14+)
 
 **Wireframes**
+
 [Transactions](https://ibb.co/y4WqvzK), [Accounts](https://ibb.co/6mm2N2y)
 
 
@@ -387,6 +396,7 @@ User is logged in, saved accounts "a" and "b"
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-15+)
 
 **Wireframes**
+
 [Transactions](https://ibb.co/y4WqvzK), [Add transaction](https://ibb.co/26qHFnt)
 
 
@@ -420,6 +430,7 @@ User is logged in
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-16+)
 
 **Wireframes**
+
 [Transactions](https://ibb.co/y4WqvzK), [Categories](https://ibb.co/gVR653s)
 
 
@@ -446,6 +457,7 @@ User is logged in
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-17+)
 
 **Wireframes**
+
 [Dashboard](https://ibb.co/nfd1VNS)
 
 
@@ -472,4 +484,5 @@ User is logged in, account "SEB" is created
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-18+)
 
 **Wireframes**
+
 [Transactions](https://ibb.co/y4WqvzK), [Accounts](https://ibb.co/6mm2N2y)
