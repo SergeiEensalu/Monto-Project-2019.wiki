@@ -55,7 +55,7 @@ About 85h of work estimated for the 3nd iteration.
 ### 4th iteration
 
 About 66h of work estimated for the 4nd iteration.
-
+(estimate time for 4th iteration is a little bit smaller, becouse the second iteration is 94h)
 [#Save transactions in database](https://github.com/SergeiEensalu/Monto-Project-2019/issues/17) - 6h <br>
 [#User setting page](https://github.com/SergeiEensalu/Monto-Project-2019/issues/45) - 8h <br>
 [#Change user password](https://github.com/SergeiEensalu/Monto-Project-2019/issues/46) - 4h <br>
