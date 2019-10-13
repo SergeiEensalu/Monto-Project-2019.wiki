@@ -4,7 +4,7 @@
 User
 
 **Preconditions** <br>
-User homepage displayed
+User is logged in
 
 **Main scenario**
 1. User clicks on "Transactions" tab
@@ -18,14 +18,13 @@ User homepage displayed
 
 **Alternative scenarios**
 * If user clicks on "Cancel" button instead of "Save" button, expense will not be saved, the user will be redirected to home page.
-* If user clicks on specific tab then user will be redirected to this specific tab.
+* If user clicks on the specific tab then user will be redirected to this specific tab.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-1+)
 
 **Wireframes**
 
-[Homepage](https://ibb.co/nfd1VNS), [Transactions](https://ibb.co/y4WqvzK), 
-[Expense form](https://ibb.co/26qHFnt)
+[Transactions](https://ibb.co/y4WqvzK), [Expense form](https://ibb.co/26qHFnt)
 
 
 ## UC-2 Logging in
@@ -47,13 +46,18 @@ Login page is displayed
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/labels/UC-2)
 
+**Wireframes**
+
+[Homepage](https://ibb.co/nfd1VNS), [Login](https://ibb.co/cNxSBh8)
+
+
 ## UC-3 Adding an income
 
 **Primary actor** <br>
 User
 
 **Preconditions** <br>
-User homepage displayed
+User is logged in
 
 **Main scenario**
 1. User clicks on "Transactions" tab
@@ -73,11 +77,7 @@ User homepage displayed
 
 **Wireframes**
 
-[Homepage](https://ibb.co/nfd1VNS)
-
-[Transactions](https://ibb.co/y4WqvzK)
-
-[Income form](https://ibb.co/26qHFnt)
+[Transactions](https://ibb.co/y4WqvzK), [Income form](https://ibb.co/26qHFnt)
 
 
 ## UC-4 Viewing dashboard
@@ -86,7 +86,7 @@ User homepage displayed
 User
 
 **Preconditions** <br>
-Monto homepage displayed
+User is logged in
 
 **Main scenario**
 1. User clicks on "Dashboard" tab
@@ -98,6 +98,11 @@ Monto homepage displayed
 * If user clicks on specific tab then user will be redirected to this specific tab.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-4+)
+
+**Wireframes**
+
+[Dashboard](https://ibb.co/nfd1VNS)
+
 
 ## UC-5 Monto registration
 
@@ -119,26 +124,34 @@ Monto landing page is displayed
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/labels/UC-5)
 
+**Wireframes**
+[Landing page](https://ibb.co/svhy86h), [Register](https://ibb.co/W6QWRSD)
+
+
 ## UC-6 Editing an expense
 
 **Primary actor** <br>
 User
 
 **Preconditions** <br>
-User homepage displayed
+User is logged in
 
 **Main scenario**
-1. User clicks on "Expenses" tab
+1. User clicks on "Transactions" tab
 2. User clicks on "Edit" button next to expense, the data of which he wants to change
 3. A window opens showing the data of the selected expense
 4. User edits expense data
 5. User clicks on "Save" button
-6. Edited expense is displayed in the table "Expense list"
+6. Edited expense is displayed in the table "Transactions list"
 
 **Alternative scenarios**
 * If user clicks on "Cancel" button instead of "Save" button, selected expense will not be saved, the user will again see a list of all expenses.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-6+)
+
+**Wireframes**
+[Transactions](https://ibb.co/y4WqvzK), [Edit](https://ibb.co/26qHFnt)
+
 
 ## UC-7 Deleting an expense
 
@@ -146,17 +159,21 @@ User homepage displayed
 User
 
 **Preconditions** <br>
-User homepage displayed
+User is logged in
 
 **Main scenario**
-1. User clicks on "Expenses" tab
+1. User clicks on "Transactions" tab
 2. User clicks on "Delete" button next to expense, the data of which he wants to delete
-3. Delited expense is removed from the table "Expense list"
+3. Deleted expense is removed from the table "Transactions list"
 
 **Alternative scenarios**
 * Are absent.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-7+)
+
+**Wireframes**
+[Transactions](https://ibb.co/y4WqvzK)
+
 
 ## UC-8 Uploading bank statements
 
@@ -164,7 +181,7 @@ User homepage displayed
 User
 
 **Preconditions** <br>
-User homepage displayed
+User is logged in
 
 **Main scenario**
 1. User clicks on "Upload file" tab
@@ -184,26 +201,31 @@ User homepage displayed
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-8+)
 
+
 ## UC-9 Editing an income
 
 **Primary actor** <br>
 User
 
 **Preconditions** <br>
-User homepage displayed
+User is logged in
 
 **Main scenario**
-1. User clicks on "Incomes" tab
+1. User clicks on "Transactions" tab
 2. User clicks on "Edit" button next to income, the data of which he wants to change
 3. A window opens showing the data of the selected income
 4. User edits incomes data
 5. User clicks on "Save" button
-6. Edited income is displayed in the table "Income list"
+6. Edited income is displayed in the table "Transactions list"
 
 **Alternative scenarios**
 * If user clicks on "Cancel" button instead of "Save" button, selected income will not be saved, the user will again see a list of all incomes.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-9+)
+
+**Wireframes**
+[Transactions](https://ibb.co/y4WqvzK), [Edit](https://ibb.co/26qHFnt)
+
 
 ## UC-10 Deleting an income
 
@@ -211,17 +233,21 @@ User homepage displayed
 User
 
 **Preconditions** <br>
-User homepage displayed
+User is logged in
 
 **Main scenario**
-1. User clicks on "Incomes" tab
+1. User clicks on "Transactions" tab
 2. User clicks on "Delete" button next to income, the data of which he wants to delete
-3. Deleted income is removed from the table "Income list"
+3. Deleted income is removed from the table "Transactions list"
 
 **Alternative scenarios**
 * Are absent.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-10+)
+
+**Wireframes**
+[Transactions](https://ibb.co/y4WqvzK)
+
 
 ## UC-11 Changing income categories
 
@@ -229,7 +255,7 @@ User homepage displayed
 User
 
 **Preconditions** <br>
-User homepage displayed
+User is logged in
 
 **Main scenario**
 1. User clicks on "Transactions" tab.
@@ -252,6 +278,10 @@ User homepage displayed
 
 [Tasks]()
 
+**Wireframes**
+[Transactions](https://ibb.co/y4WqvzK), [Categories](https://ibb.co/gVR653s)
+
+
 ## UC-12 Registration via Facebook and Google
 
 **Primary actor** <br>
@@ -269,6 +299,10 @@ Monto landing page is displayed
 
 **Alternative scenarios**
 * If user enters already existing email, different passwords or password with length less than 8 then user will not be registered.
+
+**Wireframes**
+[Landing page](https://ibb.co/svhy86h), [Register](https://ibb.co/W6QWRSD)
+
 
 [Tasks]()
 
@@ -290,6 +324,10 @@ Login page is displayed
 **Alternative scenarios**
 * If user enters wrong login credentials, notification message will appear that incorrect data has been entered, so the user will not be redirected to the home page.
 
+**Wireframes**
+[Login](https://ibb.co/cNxSBh8)
+
+
 [Tasks]()
 
 ## UC-14 Adding an account (asset)
@@ -298,7 +336,7 @@ Login page is displayed
 User
 
 **Preconditions** <br>
-User homepage displayed
+User is logged in
 
 **Main scenario**
 1. User clicks on "Transactions" tab.
@@ -314,13 +352,17 @@ User homepage displayed
 
 [Tasks]()
 
+**Wireframes**
+[Transactions](https://ibb.co/y4WqvzK), [Accounts](https://ibb.co/6mm2N2y)
+
+
 ## UC-15 Adding transactions under different accounts
 
 **Primary actor** <br>
 User
 
 **Preconditions** <br>
-User homepage displayed, saved accounts "a" and "b"
+User is logged in, saved accounts "a" and "b"
 
 **Main scenario**
 1. User clicks on "Transactions" tab
@@ -344,13 +386,17 @@ User homepage displayed, saved accounts "a" and "b"
 
 [Tasks]()
 
+**Wireframes**
+[Transactions](https://ibb.co/y4WqvzK), [Add transaction](https://ibb.co/26qHFnt)
+
+
 ## UC-16 Changing expense categories
 
 **Primary actor** <br>
 User
 
 **Preconditions** <br>
-User homepage displayed
+User is logged in
 
 **Main scenario**
 1. User clicks on "Transactions" tab.
@@ -366,12 +412,16 @@ User homepage displayed
 11. User clicks on "Edit" button next to categories dropdown list.
 12. User finds category "Netflix" in the list of categories.
 13. User clicks on "Delete" button next to the category.
-14. Category "Netflixs" gets deleted and no longer appears in the list.
+14. Category "Netflix" gets deleted and no longer appears in the list.
 
 **Alternative scenarios**
 * Are absent.
 
 [Tasks]()
+
+**Wireframes**
+[Transactions](https://ibb.co/y4WqvzK), [Categories](https://ibb.co/gVR653s)
+
 
 ## UC-17 Checking statistics
 
@@ -379,7 +429,7 @@ User homepage displayed
 User
 
 **Preconditions** <br>
-User homepage displayed
+User is logged in
 
 **Main scenario**
 1. User clicks on "Dashboard" tab
@@ -394,3 +444,6 @@ User homepage displayed
 * Are absent.
 
 [Tasks]()
+
+**Wireframes**
+[Dashboard](https://ibb.co/nfd1VNS)
