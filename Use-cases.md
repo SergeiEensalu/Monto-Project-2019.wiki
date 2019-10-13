@@ -23,8 +23,11 @@ User homepage displayed
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-1+)
 
 **Wireframes**
+
 [Homepage](https://ibb.co/nfd1VNS)
+
 [Transactions](https://ibb.co/y4WqvzK)
+
 [Expense form](https://ibb.co/26qHFnt)
 
 ## UC-2 Logging in
@@ -71,8 +74,11 @@ User homepage displayed
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-3)
 
 **Wireframes**
+
 [Homepage](https://ibb.co/nfd1VNS)
+
 [Transactions](https://ibb.co/y4WqvzK)
+
 [Income form](https://ibb.co/26qHFnt)
 
 
