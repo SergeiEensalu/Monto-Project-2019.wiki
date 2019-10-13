@@ -220,15 +220,16 @@ User homepage displayed
 2. User clicks on "+" or "-" button.
 3. User clicks on "Edit" button next to categories dropdown list.
 4. User decides to add new category "Sport", so he/she types into "Name" field "Sport".
-5. User clicks "Save" button.
-6. User sees new category "Sport" in dropdown list and decides to rename it to "Sports".
-7. User clicks on "Edit" button next to categories dropdown list.
-8. User types into "Name" field "Sports" and clicks "Save"
-9. User sees updated category "Sports" in dropdown list and decides to delete, because sports is for losers.
-10. User clicks on "Edit" button next to categories dropdown list.
-11. User finds category "Sports" in the list of categories.
-12. User clicks on "Delete" button next to the category.
-13. Category "Sports" gets deleted and no longer appears in the list.
+5. User chooses "type" "Income" or "Income and expense".
+6. User clicks "Save" button.
+7. User sees new category "Sport" in dropdown list and decides to rename it to "Sports".
+8. User clicks on "Edit" button next to categories dropdown list.
+9. User types into "Name" field "Sports" and clicks "Save"
+10. User sees updated category "Sports" in dropdown list and decides to delete, because sports is for losers.
+11. User clicks on "Edit" button next to categories dropdown list.
+12. User finds category "Sports" in the list of categories.
+13. User clicks on "Delete" button next to the category.
+14. Category "Sports" gets deleted and no longer appears in the list.
 
 **Alternative scenarios**
 * Are absent.
@@ -325,4 +326,33 @@ User homepage displayed, saved accounts "a" and "b"
 * If user clicks on "Cancel" button instead of "Save" button, income will not be saved, the user will be redirected to home page.
 * If user clicks on specific tab then user will be redirected to this specific tab. 
 
-[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=label%3AUC-3)
+[Tasks]()
+
+## UC-16 Changing expense categories
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+User homepage displayed
+
+**Main scenario**
+1. User clicks on "Transactions" tab.
+2. User clicks on "+" or "-" button.
+3. User clicks on "Edit" button next to categories dropdown list.
+4. User decides to add new category "Streaming", so he/she types into "Name" field "Streaming".
+5. User chooses "type" "Expense" or "Income and expense".
+6. User clicks "Save" button.
+7. User sees new category "Streaming" in dropdown list and decides to rename it to "Netflix".
+8. User clicks on "Edit" button next to categories dropdown list.
+9. User types into "Name" field "Netflix" and clicks "Save"
+10. User sees updated category "Netflix" in dropdown list and decides to delete, because Netflix is for losers.
+11. User clicks on "Edit" button next to categories dropdown list.
+12. User finds category "Netflix" in the list of categories.
+13. User clicks on "Delete" button next to the category.
+14. Category "Netflixs" gets deleted and no longer appears in the list.
+
+**Alternative scenarios**
+* Are absent.
+
+[Tasks]()
