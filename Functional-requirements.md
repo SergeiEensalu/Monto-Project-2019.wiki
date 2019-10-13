@@ -8,13 +8,15 @@ There is only one type of role which is user. User can have many accounts.
 * User should be able to log in via provided login form [UC-2](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-2-logging-in)
 * User should be able to log in via Facebook and Google [UC-13](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-13-logging-in-with-facebook-or-google)
 
-### Functionality related to account management
-* User should be able to add multiple accounts (assets) [UC-14](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-14-adding-an-account-asset)
-* User should be able to add transactions under different accounts [UC-15](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-15-adding-transactions-under-different-accounts)
-* User should be able to remove an account
+### Functionality related to user's account management
 * User should be able to change password
 * User should be able to recover password
-* User should be able to delete an account
+* User should be able to delete his/her account
+
+### Functionality related to account (asset) management
+* User should be able to add multiple accounts (assets) [UC-14](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-14-adding-an-account-asset)
+* User should be able to add transactions under different accounts [UC-15](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-15-adding-transactions-under-different-accounts)
+* User should be able to remove an account [UC-18](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-18-deleting-an-account-asset)
 
 ### Functionality related to incomes
 * User should be able to add income manually [UC-3](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-3-adding-an-income)
