@@ -66,3 +66,9 @@ About 36h of work estimated for the 4nd iteration.
 [#Import data from csv and show all rows in database testing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/71) - 3h <br>
 [#Add new account testing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/72) - 3h <br>
 [#Change categories testing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/73) - 3h <br>
+[#Automatic categorisation by regex tesing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/74) - 3h <br>
+[#Categories management visualization tesing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/75) - 3h <br>
+[#Income visualisation tesing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/76) - 3h <br>
+[#Expenses visualisation tesing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/77) - 3h <br>
+[#Dashboard with the most useful information tesing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/78) - 3h<br>
+[#Register with Google/Facebook tesing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/79) - 3h<br>
