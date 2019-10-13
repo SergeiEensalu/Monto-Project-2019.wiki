@@ -32,9 +32,9 @@ There is only one type of role which is user. User can have many accounts.
 * User can add income categories [UC-11](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-11-changing-income-categories)
 * User can edit income categories [UC-11](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-11-changing-income-categories)
 * User can remove income categories [UC-11](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-11-changing-income-categories)
-* User can add expense categories
-* User can edit expense categories
-* User can remove expense categories
+* User can add expense categories [UC-16](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-16-changing-expense-categories)
+* User can edit expense categories [UC-16](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-16-changing-expense-categories)
+* User can remove expense categories [UC-16](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-16-changing-expense-categories)
 
 ### Functionality related to business
 * Application should be able to suggest categories to each transaction in uploaded bank statements by predefined rules
