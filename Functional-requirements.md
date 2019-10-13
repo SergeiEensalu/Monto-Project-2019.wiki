@@ -1,4 +1,4 @@
-There is only one type of role which is user. User can have many accounts.
+There is only one type of role which is user. User can have many accounts (assets).
 
 ### Registration
 * User should be able to register via provided registration form [UC-5](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-5-monto-registration)
