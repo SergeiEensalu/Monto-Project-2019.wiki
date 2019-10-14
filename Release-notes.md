@@ -1,4 +1,4 @@
-### 2nd iteration
+## 2nd iteration
 
 Done : 
 
@@ -12,3 +12,7 @@ Done :
 * Accounts (add, delete) functionality
 * Uploade file (.csv file) functionality
 * MockUps 
+
+### Known bugs
+* When the user uploads file, he does not have the opportunity to choose the category of transaction
+* When the user tries to delete category or account, that is connected to at least one transaction, specified category or account does not get deleted
