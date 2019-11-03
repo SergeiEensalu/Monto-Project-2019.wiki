@@ -2,12 +2,16 @@ In order to test the performance of application [LoadImpact](https://loadimpact.
 
 
 ![](https://github.com/SergeiEensalu/Monto-Project-2019/blob/master/performance_overview.PNG)
-
-* Response time - response time, shows the aggregated response time for all queries
+**Terms**
+* Response time - the aggregated response time for all queries
 * VUs - concurrent users that are able to open multiple connections in parallel during a test; virtual Users constantly iterate through their user scenario until the test is over
 * Request rate - scalability measure characterizing the throughput handled by a system
 
-`import { group, sleep } from 'k6';
+It can be seen from the graph that even with a large number of virtual users, the application responds to requests in milliseconds. For example, when there were 34 requests per second the response time was 147 ms. This result indicates that the application performance is good.
+
+**Below is the script that was used for the analysis**:
+```js
+import { group, sleep } from 'k6';
 import http from 'k6/http';
 
 // Version: 1.3
@@ -140,4 +144,5 @@ export default function() {
 		sleep(Math.floor(Math.random()*5+5));
 	});
 
-}`
+}
+```
