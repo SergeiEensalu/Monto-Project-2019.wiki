@@ -9,8 +9,10 @@ In order to test the performance of application [LoadImpact](https://loadimpact.
 
 `import { group, sleep } from 'k6';
 import http from 'k6/http';
+
 // Version: 1.3
 // Creator: Load Impact URL test analyzer
+
 export let options = {
     stages: [
         {
@@ -21,7 +23,9 @@ export let options = {
     maxRedirects: 0,
     discardResponseBodies: true,
 };
+
 export default function() {
+
 	group("page_1 - https://montoapp.herokuapp.com/", function() {
 		let req, res;
 		req = [{
@@ -135,4 +139,5 @@ export default function() {
 		// Random sleep between 5s and 10s
 		sleep(Math.floor(Math.random()*5+5));
 	});
+
 }`
