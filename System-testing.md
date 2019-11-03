@@ -1,6 +1,6 @@
-In order to test the performance of application [LoadImpact](https://loadimpact.com/) service was used. The following user script was written: the user makes a request for the uniform resource locator [montoapp.herokuapp.com/](montoapp.herokuapp.com/). Below is a graph that describes this script:
+In order to test the performance of application [LoadImpact](https://loadimpact.com/) service was used. The following user script was written: the user makes a request for the uniform resource locator [montoapp.herokuapp.com/](montoapp.herokuapp.com/). 
 
-
+**Below is a graph that describes this script**
 ![](https://github.com/SergeiEensalu/Monto-Project-2019/blob/master/performance_overview.PNG)
 **Terms**
 * Response time - the aggregated response time for all queries
@@ -9,7 +9,7 @@ In order to test the performance of application [LoadImpact](https://loadimpact.
 
 It can be seen from the graph that even with a large number of virtual users, the application responds to requests in milliseconds. For example, when there were 34 requests per second the response time was 147 ms. This result indicates that the application performance is good.
 
-**Below is the script that was used for the analysis**:
+**Below is the script that was used for the analysis**
 ```js
 import { group, sleep } from 'k6';
 import http from 'k6/http';
