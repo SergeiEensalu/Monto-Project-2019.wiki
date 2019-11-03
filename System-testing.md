@@ -25,7 +25,6 @@ export let options = {
 };
 
 export default function() {
-
 	group("page_1 - https://montoapp.herokuapp.com/", function() {
 		let req, res;
 		req = [{
