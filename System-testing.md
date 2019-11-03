@@ -7,7 +7,8 @@ In order to test the performance of application [LoadImpact](https://loadimpact.
 * VUs - concurrent users that are able to open multiple connections in parallel during a test; virtual Users constantly iterate through their user scenario until the test is over
 * Request rate - scalability measure characterizing the throughput handled by a system
 
-`import { group, sleep } from 'k6';
+`
+import { group, sleep } from 'k6';
 import http from 'k6/http';
 
 // Version: 1.3
@@ -140,4 +141,5 @@ export default function() {
 		sleep(Math.floor(Math.random()*5+5));
 	});
 
-}`
+}
+`
