@@ -1,1 +1,2 @@
 [System testing](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/System-testing)
+[Automated tests](https://github.com/SergeiEensalu/Monto-Project-2019/blob/master/src/test/java/ee/ut/monto/MontoAutomatedTests.java)
