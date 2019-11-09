@@ -45,3 +45,5 @@ There is only one type of role which is user. User can have many accounts (asset
 * Application should show saved money amount for a specific month [UC-17](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-17-checking-statistics)
 * Application should show average monthly expense amount [UC-17](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-17-checking-statistics)
 * Application should show expenses and incomes by category weekly/monthly/yearly
+
+[Detailed requirements](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases)
