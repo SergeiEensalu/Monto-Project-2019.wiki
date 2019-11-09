@@ -16,3 +16,5 @@ Back end - for the data access layer will be used Spring Framework <br>
 Markup language - for annotating a document in a way that is syntactically distinguishable from the text JSX and Reactstrap will be used <br>
 Style sheet language - for describing the presentation of a document written in a markup language Inline CSS will be used <br>
 Dashboard template - to create the mockups of the flows tabler will be used <br>
+
+[Detailed requirements](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases)
