@@ -10,3 +10,7 @@
 08.10.2019 ~20 minutes via Skype
 ### 6th meeting 
 15.10.2019 ~25 minutes via Skype
+### 7th meeting 
+29.10.2019 ~25 minutes via Skype
+### 8th meeting 
+05.11.2019 ~35 minutes via Skype
