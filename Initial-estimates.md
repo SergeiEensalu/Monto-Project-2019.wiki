@@ -40,7 +40,6 @@ About 85h of work estimated for the 3nd iteration.
 [#Import data tab needs to be created](https://github.com/SergeiEensalu/Monto-Project-2019/issues/14) - 2h <br>
 [#Upload .csv file](https://github.com/SergeiEensalu/Monto-Project-2019/issues/15) - 4h <br>
 [#Upload .excel file](https://github.com/SergeiEensalu/Monto-Project-2019/issues/16) - 4h <br>
-[#Delete user](https://github.com/SergeiEensalu/Monto-Project-2019/issues/43) - 3h <br>
 [#Register with Google/Facebook](https://github.com/SergeiEensalu/Monto-Project-2019/issues/44) - 6h <br>
 [#Expense performance indicators](https://github.com/SergeiEensalu/Monto-Project-2019/issues/26) - 
  10h <br>
@@ -50,15 +49,15 @@ About 85h of work estimated for the 3nd iteration.
 [#Categories management visualization](https://github.com/SergeiEensalu/Monto-Project-2019/issues/51) - 10h <br>
 [#Regex categorization visualization](https://github.com/SergeiEensalu/Monto-Project-2019/issues/52) - 10h <br>
 [Add different categories of visualisations](https://github.com/SergeiEensalu/Monto-Project-2019/issues/29) - 8h <br>
-
+[#User setting page](https://github.com/SergeiEensalu/Monto-Project-2019/issues/45) - 8h <br>
+[#Change user password](https://github.com/SergeiEensalu/Monto-Project-2019/issues/46) - 4h <br>
 
 ### 4th iteration
 
 About 66h of work estimated for the 4nd iteration.
 (estimate time for 4th iteration is a little bit smaller, because the second iteration is 94h)<br><br>
 [#Save transactions in database](https://github.com/SergeiEensalu/Monto-Project-2019/issues/17) - 6h <br>
-[#User setting page](https://github.com/SergeiEensalu/Monto-Project-2019/issues/45) - 8h <br>
-[#Change user password](https://github.com/SergeiEensalu/Monto-Project-2019/issues/46) - 4h <br>
+[#Delete user](https://github.com/SergeiEensalu/Monto-Project-2019/issues/43) - 3h <br>
       --- TESTS --- <br>
 [#User login/logout/register testing](https://github.com/SergeiEensalu/Monto-Project-2019/issue/68) - 3h <br>
 [#Transaction testing](https://github.com/SergeiEensalu/Monto-Project-2019/issues/69) - 3h <br>
