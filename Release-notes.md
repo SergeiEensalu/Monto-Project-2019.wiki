@@ -26,7 +26,7 @@ Done :
 * Category (edit) functionality
 * Accounts (edit) functionality
 * Categorization
-* Automated test
+* Automated tests
 * System tests
 
 
