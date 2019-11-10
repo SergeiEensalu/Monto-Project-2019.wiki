@@ -25,6 +25,8 @@ Done :
 * Incomes (edit) functionality
 * Category (edit) functionality
 * Accounts (edit) functionality
+* Categorization
 * Automated test
 * System tests
+
 
