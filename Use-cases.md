@@ -486,3 +486,27 @@ User is logged in, account "SEB" is created
 **Wireframes**
 
 [Transactions](https://ibb.co/y4WqvzK), [Accounts](https://ibb.co/6mm2N2y)
+
+
+
+## UC-19 Change user password (asset)
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+User is logged in
+
+**Main scenario**
+1. User clicks on "Settings" tab.
+2. User clicks on "change password" button.
+3. User writes a current password
+4. User writes a new password
+6. User writes a new password second time
+7. User clicks "Change password"
+8. User get a message, that "Password changed successfully.". Use Clik "Ok" button
+
+**Alternative scenarios**
+* Are absent.
+
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-19)
