@@ -489,7 +489,7 @@ User is logged in, account "SEB" is created
 
 
 
-## UC-19 Change user password (asset)
+## UC-19 Change user password 
 
 **Primary actor** <br>
 User
@@ -510,3 +510,25 @@ User is logged in
 * Are absent.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-19)
+
+
+## UC-20 Delete user
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+User is logged in
+
+**Main scenario**
+1. User clicks on "Settings" tab.
+2. User clicks on "delete user" button.
+3. User writes a current password
+4. User clicks "Delete button"
+6. User is deleted, message "user deleted successfully."
+7. Logout from session
+
+**Alternative scenarios**
+* Are absent.
+
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-20)
