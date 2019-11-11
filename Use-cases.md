@@ -532,3 +532,24 @@ User is logged in
 * Are absent.
 
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-20)
+
+
+## UC-21 recover user password
+
+**Primary actor** <br>
+User
+
+**Preconditions** <br>
+User is logout
+
+**Main scenario**
+1. User clicks on "forgot password" tab.
+2. User writes a user email adress
+3. User check email and on the mail see the new autamated genereted password
+4. User copy this password and log in into the web application
+
+**Alternative scenarios**
+* Are absent.
+
+[Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-21)
+
