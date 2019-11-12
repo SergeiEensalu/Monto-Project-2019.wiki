@@ -31,4 +31,4 @@ Done :
 * Dashboard
 
 ### Known bugs
-* When the user uploads file he does not work in heroku. Error : "ERR_CONNECTION_REFUSED". In the localHost is work well
+* When the user uploads file it does not work in Heroku. 
