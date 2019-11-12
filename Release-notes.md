@@ -31,4 +31,4 @@ Done :
 * Dashboard
 
 ### Known bugs
-* When the user uploads file it does not work in Heroku. 
+* File upload not working in Heroku
