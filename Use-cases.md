@@ -499,12 +499,12 @@ User is logged in
 
 **Main scenario**
 1. User clicks on "Settings" tab.
-2. User clicks on "change password" button.
-3. User writes a current password.
-4. User writes a new password.
-6. User writes a new password second time.
+2. User clicks on "Change password" button.
+3. User enters current password.
+4. User enters new password.
+6. User enters new password again.
 7. User clicks on "Change password" button.
-8. Message "Password changed successfully." is displayed to the user.
+8. Message "Password changed successfully" is displayed to the user.
 9. User clicks on "Ok" button.
 
 **Alternative scenarios**
