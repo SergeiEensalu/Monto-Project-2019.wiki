@@ -443,9 +443,9 @@ User
 User is logged in
 
 **Main scenario**
-1. User clicks on "Dashboard" tab
-2. User decides to check statistics for current month/
-3. User clicks "Filter" option and chooses "This month"
+1. User clicks on "Dashboard" tab.
+2. User decides to check statistics for current month/.
+3. User clicks "Filter" option and chooses "This month".
 4. User sees income amount and expense amount for current month.
 5. User also sees how much money was saved this month.
 6. User scrolls down and sees average monthly saved money amount.
@@ -474,8 +474,8 @@ User is logged in, account "SEB" is created
 2. User clicks on "+" or "-" button.
 3. User clicks on "Edit" button next to accounts dropdown list.
 4. User decides to delete account "SEB", because he/se doesn't use it.
-6. User clicks "Delete" button next to "SEB" account.
-7. User clicks "Cancel" button.
+6. User clicks on "Delete" button next to "SEB" account.
+7. User clicks on "Cancel" button.
 8. Account "SEB" no longer appears in dropdown list.
 
 **Alternative scenarios**
@@ -500,15 +500,16 @@ User is logged in
 **Main scenario**
 1. User clicks on "Settings" tab.
 2. User clicks on "change password" button.
-3. User writes a current password
-4. User writes a new password
-6. User writes a new password second time
-7. User clicks "Change password"
-8. User get a message, that "Password changed successfully.". Use Clik "Ok" button
+3. User writes a current password.
+4. User writes a new password.
+6. User writes a new password second time.
+7. User clicks on "Change password" button.
+8. Message "Password changed successfully." is displayed to the user.
+9. User cliks on "Ok" button.
 
 **Alternative scenarios**
-* Are absent.
-
+* If user writes an incorrect current password and tries to save a new password then the message "Entered credentials are invalid." is displayed to the user. Password will not be changed.
+* If user chooses a new password that is less than 8 characters long then message "Password must be at least 8 characters long" is displayed to the user. Password will not be changed.
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-19)
 
 
