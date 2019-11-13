@@ -505,7 +505,7 @@ User is logged in
 6. User writes a new password second time.
 7. User clicks on "Change password" button.
 8. Message "Password changed successfully." is displayed to the user.
-9. User cliks on "Ok" button.
+9. User clicks on "Ok" button.
 
 **Alternative scenarios**
 * If user writes an incorrect current password and tries to save a new password then the message "Entered credentials are invalid." is displayed to the user. Password will not be changed.
@@ -524,11 +524,11 @@ User is logged in
 
 **Main scenario**
 1. User clicks on "Settings" tab.
-2. User clicks on "delete user" button.
-3. User writes a current password
-4. User clicks "Delete button"
-6. User is deleted, message "user deleted successfully."
-7. Logout from session
+2. User clicks on "Delete user" button.
+3. User enters current password.
+4. User clicks on "Delete" button.
+6. User is deleted, message "User deleted successfully" is displayed.
+7. User is logged out.
 
 **Alternative scenarios**
 * Are absent.
@@ -536,19 +536,19 @@ User is logged in
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-20)
 
 
-## UC-21 recover user password
+## UC-21 recover password
 
 **Primary actor** <br>
 User
 
 **Preconditions** <br>
-User is logout
+User is logged out
 
 **Main scenario**
-1. User clicks on "forgot password" tab.
-2. User writes a user email adress
-3. User check email and on the mail see the new autamated genereted password
-4. User copy this password and log in into the web application
+1. User clicks on "Forgot password" tab.
+2. User enters email address.
+3. User check email and on the mail see the new automated generated password.
+4. User copys this password and logs into the web application.
 
 **Alternative scenarios**
 * Are absent.
