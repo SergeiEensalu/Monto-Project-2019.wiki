@@ -39,7 +39,7 @@ There is only one type of role which is user. User can have many accounts (asset
 * User can remove expense categories [UC-16](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-16-changing-expense-categories)
 
 ### Functionality related to business
-* Application should be able to suggest categories to each transaction in uploaded bank statements by predefined rules 
+* Application should be able to suggest categories to each transaction in uploaded bank statements by predefined rules [UC-8](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-8-uploading-bank-statements)
 * Application should show income amount for a specific month [UC-17](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-17-checking-statistics)
 * Application should show expense amount for a specific month [UC-17](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-17-checking-statistics)
 * Application should show saved money amount for a specific month [UC-17](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Use-cases#uc-17-checking-statistics)
