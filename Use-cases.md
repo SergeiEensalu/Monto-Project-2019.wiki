@@ -510,6 +510,7 @@ User is logged in
 **Alternative scenarios**
 * If user writes an incorrect current password and tries to save a new password then the message "Entered credentials are invalid." is displayed to the user. Password will not be changed.
 * If user chooses a new password that is less than 8 characters long then message "Password must be at least 8 characters long" is displayed to the user. Password will not be changed.
+
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-19)
 
 
