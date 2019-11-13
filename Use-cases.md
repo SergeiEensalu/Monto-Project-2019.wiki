@@ -536,7 +536,7 @@ User is logged in
 [Tasks](https://github.com/SergeiEensalu/Monto-Project-2019/issues?utf8=%E2%9C%93&q=+label%3AUC-20)
 
 
-## UC-21 recover password
+## UC-21 Recover password
 
 **Primary actor** <br>
 User
