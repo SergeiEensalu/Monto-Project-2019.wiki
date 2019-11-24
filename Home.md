@@ -18,3 +18,4 @@ Sergei Eensalu
 ## [1st iteration](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/1st-iteration)
 ## [2nd iteration](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/2nd-iteration)
 ## [3rd iteration](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/3rd-Iteration)
+## [Peer review](https://docs.google.com/document/d/1u3BWmQ44y16z1v_cjSjRYNiPrH7Mzjzv7qdJk5h0fU8/edit?usp=sharing)
