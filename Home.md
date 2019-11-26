@@ -1,4 +1,4 @@
-## Description of the project
+## Project description
 
  Working prototype of a single page application where the
 user can add, edit and remove incomes and expenses. The transactions upload should
