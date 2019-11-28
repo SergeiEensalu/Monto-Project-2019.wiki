@@ -90,9 +90,7 @@ User is logged in
 
 **Main scenario**
 1. User clicks on "Dashboard" tab
-2. User sees different graphs based on his spendings and incomes
-3. If user clicks on "Income" button in the "Dashboard" page then only graphs based on incomes are displayed.
-4. If user clicks on "Expense" button in the "Dashboard" page then only graphs based on expenses are displayed.
+2. User sees different graphs based on his spendings and incomes.
 
 **Alternative scenarios**
 * If user clicks on specific tab then user will be redirected to this specific tab.
