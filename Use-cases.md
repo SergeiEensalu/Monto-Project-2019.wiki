@@ -442,12 +442,11 @@ User is logged in
 
 **Main scenario**
 1. User clicks on "Dashboard" tab.
-2. User decides to check statistics for current month/.
-3. User clicks "Filter" option and chooses "This month".
-4. User sees income amount and expense amount for current month.
-5. User also sees how much money was saved this month.
-6. User scrolls down and sees average monthly saved money amount.
-7. User scrolls down and sees average monthly expense amount.
+2. User sees income amount and expense amount for current month.
+3. User also sees how much money was saved money this month.
+4. User sees top 3 categories.
+5. User sees number of accounts.
+6. User sees saving proportion.
 
 **Alternative scenarios**
 * Are absent.
