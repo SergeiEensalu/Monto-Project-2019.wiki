@@ -7,5 +7,5 @@
 7. The application should be easy to use and understandable so learning it should take maximum 30 minutes - **Application took our test users less than 30 minutes to learn. It is really understandable and easy.**
 8. Only authorized users are allowed to use the application - **Authorization works correctly and only registered users are allowed to use the application.**
 9. Password recovery email receiving should not take longer than 15 minutes. - **Not yet tested.**
-10. A web application should be capable enough to handle 1 million users with affecting its performance
+10. A web application should be capable enough to handle 1 million users without affecting its performance
 11. The software should be portable. So moving from one OS to other OS does not create any problem. - **It works perfectly fine in Windows as well as in macOS and Unix operating systems.**
