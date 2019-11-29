@@ -1,4 +1,4 @@
-## All our meetings start with discussion about what new was implemented, are there any known bugs, what we are trying to do next and then Customers give us their opinion and suggests some improvements.
+## All our meetings start with discussion about what new was implemented, are there any known bugs, what we are trying to do next and then customers give us their opinion and suggests some improvements.
 
 ### 1st meeting
 10.09.2019 ~45 minutes via Skype - Discussed what needs to be implemented [document](https://docs.google.com/document/d/16uSL08f7BLYUSh0BVgnijYju6fCCMn5TidtyBkaPRUk/edit)
