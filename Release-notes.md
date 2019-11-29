@@ -32,3 +32,14 @@ Done :
 
 ### Known bugs
 * File upload not working in Heroku
+
+## 4th iteration
+Done:
+* User settings improvements
+* File upload improvements
+* File upload works in Heroku
+* Dashboard improvements
+* Regex rules for automatic categorization
+* Automated test cover all core use cases
+
+
