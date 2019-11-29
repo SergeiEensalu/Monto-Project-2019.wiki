@@ -1,0 +1,5 @@
+### [Automated tests](https://github.com/SergeiEensalu/Monto-Project-2019/blob/master/src/test/java/ee/ut/monto/MontoAutomatedTests.java)
+### [Non-functional requirements verification](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Non-functional-requirements-verification)
+### [Release notes](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Release-notes)
+### [Internal acceptance testing](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Internal-accceptance-testing)
+### [Response to peer-review](https://github.com/SergeiEensalu/Monto-Project-2019/wiki/Response-to-the-peer-review)
