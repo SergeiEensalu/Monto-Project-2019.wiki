@@ -447,6 +447,8 @@ User is logged in
 4. User sees top 3 categories.
 5. User sees number of accounts.
 6. User sees saving proportion.
+7. User can see top 10 categories names.
+8. User can see top 10 accounts names.
 
 **Alternative scenarios**
 * Are absent.
