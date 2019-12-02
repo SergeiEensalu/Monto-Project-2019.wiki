@@ -544,8 +544,8 @@ User is logged out
 **Main scenario**
 1. User clicks on "Forgot password" tab.
 2. User enters email address.
-3. User check email and on the mail see the new automated generated password.
-4. User copys this password and logs into the web application.
+3. User checks email to view letter that contains new automatically generated password.
+4. User copies this password and logs into the web application.
 
 **Alternative scenarios**
 * Are absent.
