@@ -1,4 +1,4 @@
-# [Peer review](https://docs.google.com/document/d/1TBkE9hbcYlNNIQ7wmeRBH-GrvvtDLoDy2gqbAIpWBeo/edit?usp=sharing)
+# [Peer review of our application](https://docs.google.com/document/d/1TBkE9hbcYlNNIQ7wmeRBH-GrvvtDLoDy2gqbAIpWBeo/edit?usp=sharing)
 
 # Response
 
