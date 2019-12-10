@@ -6,5 +6,5 @@
 6. Adding transactions in format .csv should not take longer than 10 seconds - **It takes less than 10 seconds to upload .csv format file.**
 7. The application should be easy to use and understandable so learning it should take maximum 30 minutes - **Application took our test users less than 10 minutes to learn. It is really understandable and easy.**
 8. Only authorized users are allowed to use the application - **Authorization works correctly and only registered users are allowed to use the application.**
-10. A web application should be capable enough to handle 50 users without affecting its performance. - It works well, tested it with JMeter
+10. A web application should be capable enough to handle 50 users without affecting its performance. - **It works well, tested it with JMeter**
 11. The software should be portable. So moving from one OS to other OS does not create any problem. - **It works perfectly fine in Windows as well as in macOS and Unix operating systems.**
